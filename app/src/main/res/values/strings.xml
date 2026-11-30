@@ -1,0 +1,9 @@
+<!-- FILE: app/src/main/res/values/strings.xml -->
+<resources>
+    <string name="app_name">Latihan P1 - Chafidz Shafrijal</string>
+    <string name="student_name">Chafidz Shafrijal</string>
+    <string name="student_nim">NIM: 42240235</string>
+    <string name="student_class">Kelas RPL 5A 2024 • Pemrograman Mobile Advanced</string>
+    <string name="learning_target_title">Target Belajar &amp; Ide Aplikasi</string>
+    <string name="learning_target_desc">Membangun aplikasi mobile pencatatan keuangan &amp; patungan grup berbasis cloud dengan antarmuka modern yang cepat dan responsif.</string>
+</resources>
